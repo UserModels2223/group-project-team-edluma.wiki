@@ -13,4 +13,4 @@ As it can be seen in the figure above, it will first be checked, if the item is 
 
 Afterwards, it will be checked, when the item was last flipped. If it was flipped within the last _n_ appearances, it will not immediately get flipped again to allow the user to see the item repeatedly in the same configuration and memorize it when getting presented the item initially. This number of stable turns is not fixed and could either be configurable per dataset or item, or decrease over time as the item gets shown in larger time periods as the user is able to master it.
 
-If the first two conditions are false, it will be checked if the flipping activation of the _A_f of the item is above a certain configurable threshold, after which the item will get flipped and the threshold is reset. 
+If the first two conditions are false, it will be checked if the flipping activation of the _A_ f of the item is above a certain configurable threshold, after which the item will get flipped and the threshold is reset. 
