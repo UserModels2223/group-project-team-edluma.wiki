@@ -1,1 +1,1 @@
-_project by Eden Heijnekamp, Matthew Melcherts and Ludwig Sickert_
+_A project by Eden Heijnekamp, Matthew Melcherts and Ludwig Sickert_
