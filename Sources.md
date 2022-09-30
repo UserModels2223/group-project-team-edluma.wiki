@@ -6,3 +6,6 @@ multiple retrievals increase retention:
 
 different types of cues increase learning (hypothesis for our case is that target-source and source-target are different cues):
 [Most vocabulary is learned from context](https://psycnet.apa.org/record/1987-97117-006)
+
+[The mnemonic keyword method: The effects of bidirectional retrieval training and of ability to image on foreign language vocabulary recall](https://www.sciencedirect.com/science/article/abs/pii/S0959475207000357)
+(experiment showing bidirectional retrieval training increases recall)
