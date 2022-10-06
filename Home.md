@@ -6,4 +6,6 @@ We aim to optimize the base slimstampen activation-based algorithm by introducin
 
 [Data](https://github.com/UserModels2223/group-project-team-edluma/wiki/Data)
 
+[Sources](https://github.com/UserModels2223/group-project-team-edluma/wiki/Sources)
+
 Our team members are Eden Heijnekamp, Matthew Melcherts and Ludwig Sickert.
