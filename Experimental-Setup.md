@@ -1,0 +1,3 @@
+In order to test the influence of flipping the facts during the learning session, an experiment will be carried out. Participants will perform a 10 minute learning session either with or without utilizing the flipped cards, followed by a 2 minute distraction test. Afterward they will be tested on their knowledge over all their learned words with a 50/50 ratio of flipped and non-flipped words during the test.
+
+The test will be implemented in [OpenSesame](https://osdoc.cogsci.nl/).
