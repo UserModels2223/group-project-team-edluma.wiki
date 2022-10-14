@@ -13,7 +13,7 @@ As seen in the figure above, it will first be checked if the item is a new item,
 
 Afterwards, it will be checked when the item was last flipped. If it was flipped within the last _n_ appearances, it will not immediately get flipped again to allow the user to see the item repeatedly in the same configuration and memorize it when getting presented the item initially. This number of stable turns is not fixed. It could either be configurable per dataset or item or decrease over time as the item gets shown in larger periods as the user manages to retain it.
 
-If the first two conditions are false, it will be checked if the flipping activation of the _A_ f of the item is above a certain configurable threshold, after which the item will get flipped, and the threshold is updated. 
+If the first two conditions are false, it will be checked if the flipping activation of the _A_ f of the item is above a certain configurable threshold, after which the item will get flipped, and the threshold is updated. _A_ f behaves similarly to the normal activation of the base slimstampen model. Currently the flipping threshold is set to -0.75 and the initial learning rate parameter $\alpha$ to 0.3.
 
 # Interface
 
