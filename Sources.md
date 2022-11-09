@@ -1,3 +1,5 @@
+Some of the research behind our idea:
+
 Spacing effect:
 [An Individual's Rate of Forgetting Is Stable Over Time but Differs Across Materials](https://doi.org/10.1111/tops.12183)
 
