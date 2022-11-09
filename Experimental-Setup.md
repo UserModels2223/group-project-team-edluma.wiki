@@ -1,3 +1,3 @@
-In order to test the influence of flipping the facts during the learning session, an experiment will be carried out. Participants will perform a 10 minute learning session either with or without utilizing the flipped cards, followed by a 1 minute rest time. Afterward they will be tested on their knowledge over all their learned words with a 50/50 ratio of flipped and non-flipped words during the test.
+In order to test the influence of flipping the facts during the learning session, an experiment will be carried out. Participants will perform a 10-minute learning session either with or without utilizing the flipped facts, followed by a 1-minute rest time. Afterwards, they will be tested on their knowledge of all their learned words with a 50/50 ratio of flipped and non-flipped words during the test. A maximum number of 20 questions will be given in the final test, so if a participant learns more than 20 words during his training session, some words will be discarded randomly.
 
-The test will be implemented in [OpenSesame](https://osdoc.cogsci.nl/).
+The test is implemented in [OpenSesame](https://osdoc.cogsci.nl/).
